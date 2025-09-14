@@ -1,0 +1,36 @@
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  /* background: #4b79a1;
+  background: linear-gradient(to right, #283e51, #4b79a1); */
+  /* #141E30
+  #243B55 */
+
+  /* background: linear-gradient(to top, #16222a, #3a6073); */
+  background: linear-gradient(to top, #141e30, #243b55);
+}
+
+/* Custom Fonts */
+@font-face {
+  font-family: IBM;
+  src: url("/public/Fonts/IBM/IBMPlexSansArabic-Regular.ttf");
+  font-weight: 500;
+}
+@font-face {
+  font-family: IBM;
+  src: url("/public/Fonts/IBM/IBMPlexSansArabic-Light.ttf");
+  font-weight: 400;
+}
+@font-face {
+  font-family: IBM;
+  src: url("/public/Fonts/IBM/IBMPlexSansArabic-Medium.ttf");
+  font-weight: 600;
+}
+
+.orbitron {
+  font-family: "Orbitron", sans-serif;
+}
+
+.nunito {
+  font-family: "Nunito Sans", sans-serif;
+}
